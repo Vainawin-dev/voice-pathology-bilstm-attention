@@ -168,5 +168,4 @@ output of this exact code version.
 
 ## Author
 
-**Vainawin Piyamitmongkol (畢安然)** · [GitHub](https://github.com/Vainawin-dev) ·
-[LinkedIn](https://www.linkedin.com/in/vainawin)
+**Vainawin Piyamitmongkol (畢安然)** ·[LinkedIn](https://www.linkedin.com/in/vainawin)
