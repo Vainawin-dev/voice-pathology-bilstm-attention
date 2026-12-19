@@ -10,6 +10,12 @@ This repository contains the research code that accompanies my master's thesis
 (Tamkang University, M.S. in Computer Science and Information Engineering, 2026) and a
 conference paper presented at CICET 2026.
 
+**Tech stack:** Python · TensorFlow / Keras · librosa · scikit-learn · NumPy · Matplotlib
+
+**中文簡介：** 本專案為淡江大學資訊工程學系碩士論文之研究程式碼。將語音轉換為 MFCC 特徵序列，
+以 BiLSTM 結合自注意力機制（BiLSTM-SA）進行健康與病理嗓音的二元分類，並與 RNN、LSTM、GRU、
+ResNet 風格 CNN 及 BiLSTM 比較（分層 5 折交叉驗證）。論文報告之 BiLSTM-SA F1 約 0.94。
+
 > **Scope.** The thesis title refers to *multi-class* voice pathology diagnosis as the long-term
 > goal. The system implemented and evaluated here is a **binary** classifier
 > (healthy vs. pathological). Extending it to specific pathology classes is future work.
@@ -72,8 +78,8 @@ prefix are skipped.
 ## Setup
 
 ```bash
-git clone https://github.com/Vainawin-dev/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/Vainawin-dev/voice-pathology-bilstm-attention.git
+cd voice-pathology-bilstm-attention
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate

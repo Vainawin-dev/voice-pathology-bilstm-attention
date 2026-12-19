@@ -1,0 +1,9 @@
+# Audio data and generated files (datasets are not redistributed)
+data/
+*.wav
+*.npz
+results/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
